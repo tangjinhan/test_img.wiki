@@ -1,4 +1,6 @@
-Welcome to the test_img wiki!
-fdsfa faf
-* dfasfa
-sfsf 
+合成图像，基于鱼眼背景和非鱼眼背景训练图像的训练结果对比如下表：（其中非鱼眼背景图像是不重复的，每个版本的训练集数量都为2000张）
+
+composite accurate train data	Val	0.855	0.329	0.866	0.769	80	489	20220506	 
+composite train data	Val	0.815	0.297	0.809	0.783	80	489	20220506	 
+composite accurate train data（not fisheye bg img）	Val	0.812	0.305	0.88	0.712	80	489	20220506	 
+结论：非鱼眼背景图像合成的训练数据的训练结果较鱼眼背景图像合成的整体效果会更差一些，其中，召回率（漏检率）下降比较明显，不过，精准率提升明显* * 
